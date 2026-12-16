@@ -1,0 +1,807 @@
+{
+  "attachObject": [
+    "id",
+    " model",
+    " bone",
+    " x",
+    "y",
+    "z",
+    " rx",
+    "ry",
+    "rz"
+  ],
+  "bindResidentVehicle": [
+    "model",
+    "x",
+    "y",
+    "z"
+  ],
+  "canRepairVehicle": [
+    "handle"
+  ],
+  "changeModeRecord": [
+    "id",
+    "key",
+    "previous",
+    "value",
+    "cost",
+    "commandId",
+    "payee"
+  ],
+  "clearHUD": [
+    "id",
+    "resource",
+    "slot"
+  ],
+  "clearPlayerObjectTransform": [
+    "player",
+    "id"
+  ],
+  "closeDialog": [
+    "id",
+    "seq"
+  ],
+  "closeUI": [
+    "id"
+  ],
+  "command": [
+    "name",
+    " fn",
+    " useWaypoint"
+  ],
+  "commitData": [
+    "id",
+    "edits",
+    "cost",
+    "commandId",
+    "payee",
+    "funds",
+    "bankCredit"
+  ],
+  "compareAndSetCharacterData": [
+    "edits"
+  ],
+  "compareAndSetServerData": [
+    "k",
+    "previous",
+    "v"
+  ],
+  "createObject": [
+    "..."
+  ],
+  "createPed": [
+    "model",
+    "x",
+    "y",
+    "z",
+    "heading"
+  ],
+  "createVehicle": [
+    "model",
+    "x",
+    "y",
+    "z",
+    "heading",
+    "engineOn",
+    "modelSet"
+  ],
+  "createVehicleFromResidentModel": [
+    "low",
+    "x",
+    "y",
+    "z",
+    "heading",
+    "engineOn"
+  ],
+  "destroyEntity": [
+    "handle"
+  ],
+  "destroyObject": [
+    "handle"
+  ],
+  "detachObject": [
+    "id"
+  ],
+  "findCharacters": [
+    "key",
+    "value",
+    "after",
+    "field"
+  ],
+  "getCharacterData": [
+    "id",
+    "k"
+  ],
+  "getEntityDimension": [
+    "entity"
+  ],
+  "getEntityPosition": [
+    "entity"
+  ],
+  "getModeRecord": [
+    "id",
+    "key"
+  ],
+  "getObjectTransform": [
+    "id"
+  ],
+  "getPlayerArmour": [
+    "id"
+  ],
+  "getPlayerData": [
+    "id",
+    "k"
+  ],
+  "getPlayerDimension": [
+    "id"
+  ],
+  "getPlayerHealth": [
+    "id"
+  ],
+  "getPlayerId": [
+    "id"
+  ],
+  "getPlayerLevel": [
+    "id"
+  ],
+  "getPlayerMoney": [
+    "id",
+    "stash"
+  ],
+  "getPlayerNavigationTarget": [
+    "id"
+  ],
+  "getPlayerPlaySeconds": [
+    "id"
+  ],
+  "getPlayerPosition": [
+    "id"
+  ],
+  "getPlayerVehicle": [
+    "id"
+  ],
+  "getPlayerVehicleContext": [
+    "id",
+    "radius",
+    "includeUnavailable"
+  ],
+  "getPlayerWantedLevel": [
+    "id"
+  ],
+  "getPlayerWeapons": [
+    "id"
+  ],
+  "getServerData": [
+    "k"
+  ],
+  "getVehicleDoorAngle": [
+    "id",
+    "door"
+  ],
+  "getVehicleEngine": [
+    "id"
+  ],
+  "getVehicleFuel": [
+    "id"
+  ],
+  "getVehicleHeading": [
+    "entity"
+  ],
+  "getVehicleIndicators": [
+    "id"
+  ],
+  "getVehicleLights": [
+    "id"
+  ],
+  "getVehicleLocked": [
+    "id"
+  ],
+  "getVehicleModel": [
+    "id"
+  ],
+  "getVehicleParts": [
+    "id"
+  ],
+  "givePlayerMoney": [
+    "id",
+    "amount",
+    "key",
+    "stash"
+  ],
+  "givePlayerWeapon": [
+    "id",
+    "hash",
+    "clip",
+    "equip"
+  ],
+  "isAutomaticCharacter": [
+    "id"
+  ],
+  "isPlayerDowned": [
+    "id"
+  ],
+  "isPlayerFrozen": [
+    "id"
+  ],
+  "isPlayerIdleCameraEnabled": [
+    "id"
+  ],
+  "isPlayerInvincible": [
+    "id"
+  ],
+  "isPlayerScreenCovered": [
+    "id"
+  ],
+  "isPlayerStockShopsEnabled": [
+    "id"
+  ],
+  "isTextChatEnabled": [],
+  "isVehicleDamaged": [
+    "handle"
+  ],
+  "isVehicleDestroyed": [
+    "handle"
+  ],
+  "kickPlayer": [
+    "id",
+    " reason"
+  ],
+  "listServerData": [
+    "prefix"
+  ],
+  "loadModule": [
+    "name"
+  ],
+  "log": [
+    "category",
+    "text"
+  ],
+  "moveVehicle": [
+    "id",
+    "x",
+    "y",
+    "z",
+    "rx",
+    "ry",
+    "rz",
+    "duration"
+  ],
+  "on": [
+    "event",
+    " fn"
+  ],
+  "onKey": [
+    "key",
+    " handler",
+    " scope"
+  ],
+  "onUI": [
+    "resource",
+    "action",
+    "handler"
+  ],
+  "onUIClose": [
+    "resource",
+    "handler"
+  ],
+  "openUI": [
+    "id",
+    "resource"
+  ],
+  "playAnimation": [
+    "id",
+    " dictionary",
+    " clip",
+    " loop"
+  ],
+  "playScenario": [
+    "id",
+    "name",
+    "duration"
+  ],
+  "playUpperBodyGesture": [
+    "id",
+    "dictionary",
+    "clip",
+    "duration"
+  ],
+  "playerAt": [
+    "x",
+    "y",
+    "z",
+    "radius",
+    "world"
+  ],
+  "playerFromId": [
+    "slot"
+  ],
+  "previewVehicleCustomization": [
+    "id",
+    "vehicle",
+    "slot",
+    "item"
+  ],
+  "readLog": [
+    "category",
+    "limit"
+  ],
+  "removeMarker": [
+    "id",
+    " slot"
+  ],
+  "removePlayerFromVehicle": [
+    "id"
+  ],
+  "removePlayerWeapon": [
+    "id",
+    "hash"
+  ],
+  "removeText": [
+    "id",
+    "slot"
+  ],
+  "repairVehicle": [
+    "handle"
+  ],
+  "resetPlayerCamera": [
+    "id"
+  ],
+  "revivePlayer": [
+    "id"
+  ],
+  "sendChatMessage": [
+    "id",
+    "text",
+    "color"
+  ],
+  "sendUI": [
+    "id",
+    "fields"
+  ],
+  "setCalmedWaveHeightScale": [
+    "scale"
+  ],
+  "setCharacterData": [
+    "id",
+    "k",
+    "v"
+  ],
+  "setChatChannels": [
+    "text",
+    "voice"
+  ],
+  "setDialogResource": [
+    "resource"
+  ],
+  "setEntityDimension": [
+    "entity",
+    "value"
+  ],
+  "setEntityOwner": [
+    "entity",
+    "player"
+  ],
+  "setEntityViewer": [
+    "entity",
+    "viewer"
+  ],
+  "setHUD": [
+    "id",
+    "resource",
+    "fields",
+    "slot"
+  ],
+  "setInitialPlayerData": [
+    "key",
+    "value"
+  ],
+  "setMapDoorLocked": [
+    "world",
+    "model",
+    "x",
+    "y",
+    "z",
+    "heading",
+    "locked"
+  ],
+  "setMapIcon": [
+    "id",
+    "slot",
+    "target",
+    "options"
+  ],
+  "setMarker": [
+    "id",
+    "slot",
+    "x",
+    "y",
+    "z",
+    "radius",
+    "label",
+    "navigation",
+    "appearance"
+  ],
+  "setObjectCarryable": [
+    "handle",
+    "enabled"
+  ],
+  "setObjectFrozen": [
+    "handle",
+    "enabled"
+  ],
+  "setObjectTransform": [
+    "id",
+    "x",
+    "y",
+    "z",
+    "rx",
+    "ry",
+    "rz"
+  ],
+  "setPedStationary": [
+    "handle",
+    "enabled"
+  ],
+  "setPhoneState": [
+    "id",
+    "status",
+    "display"
+  ],
+  "setPlayerArmour": [
+    "id",
+    "value"
+  ],
+  "setPlayerBar": [
+    "id",
+    "slot",
+    "spec"
+  ],
+  "setPlayerCamera": [
+    "id",
+    "x",
+    "y",
+    "z",
+    "target",
+    "fov",
+    "duration"
+  ],
+  "setPlayerData": [
+    "id",
+    "k",
+    "v"
+  ],
+  "setPlayerDimension": [
+    "id",
+    "value"
+  ],
+  "setPlayerFrozen": [
+    "id",
+    "on"
+  ],
+  "setPlayerHealth": [
+    "id",
+    "value"
+  ],
+  "setPlayerIdleCameraEnabled": [
+    "id",
+    "enabled"
+  ],
+  "setPlayerInvincible": [
+    "id",
+    "on"
+  ],
+  "setPlayerLevel": [
+    "id",
+    "value"
+  ],
+  "setPlayerListColor": [
+    "id",
+    "rgb",
+    "mapModifier"
+  ],
+  "setPlayerMeleeDamage": [
+    "id",
+    "amount"
+  ],
+  "setPlayerMeleeEnabled": [
+    "id",
+    "on"
+  ],
+  "setPlayerModel": [
+    "id",
+    "model",
+    "authoritative"
+  ],
+  "setPlayerNameTag": [
+    "id",
+    "text",
+    "showHealth",
+    "color"
+  ],
+  "setPlayerObjectTransform": [
+    "player",
+    "id",
+    "x",
+    "y",
+    "z",
+    "rx",
+    "ry",
+    "rz"
+  ],
+  "setPlayerOutfit": [
+    "id",
+    "model",
+    "items"
+  ],
+  "setPlayerPhoneEnabled": [
+    "id",
+    "on"
+  ],
+  "setPlayerPosition": [
+    "id",
+    "x",
+    "y",
+    "z",
+    "fx",
+    "fy",
+    "waitForGround"
+  ],
+  "setPlayerRespawnDelay": [
+    "id",
+    "ms"
+  ],
+  "setPlayerScreenCovered": [
+    "id",
+    "covered"
+  ],
+  "setPlayerShotDamage": [
+    "id",
+    "weapon",
+    "amount"
+  ],
+  "setPlayerStockShopsEnabled": [
+    "id",
+    "enabled"
+  ],
+  "setPlayerWantedLevel": [
+    "id",
+    "stars"
+  ],
+  "setPlayerWeaponCollection": [
+    "id",
+    "hash"
+  ],
+  "setSceneLimit": [
+    "limit"
+  ],
+  "setScreenImage": [
+    "id",
+    "slot",
+    "image",
+    "x",
+    "y",
+    "width",
+    "opacity"
+  ],
+  "setScreenText": [
+    "id",
+    "slot",
+    "text",
+    "x",
+    "y",
+    "color",
+    "font",
+    "size"
+  ],
+  "setScreenTextResource": [
+    "resource"
+  ],
+  "setServerData": [
+    "k",
+    "v"
+  ],
+  "setStartingBalances": [
+    "cash",
+    "stash"
+  ],
+  "setStreamMapIcon": [
+    "id",
+    "kind",
+    "options"
+  ],
+  "setStreamRange": [
+    "kind",
+    "enter",
+    "leave",
+    "delayMs"
+  ],
+  "setTrigger": [
+    "id",
+    "slot",
+    "x",
+    "y",
+    "z",
+    "radius"
+  ],
+  "setVehicleCustomizationItem": [
+    "vehicle",
+    "slot",
+    "item"
+  ],
+  "setVehicleDimensionWithOccupants": [
+    "entity",
+    "value"
+  ],
+  "setVehicleDoorAngle": [
+    "id",
+    "door",
+    "ratio"
+  ],
+  "setVehicleEngine": [
+    "id",
+    "on"
+  ],
+  "setVehicleFuel": [
+    "id",
+    "percent"
+  ],
+  "setVehicleIndicators": [
+    "id",
+    "mask"
+  ],
+  "setVehicleKeyContext": [
+    "policy"
+  ],
+  "setVehicleLights": [
+    "id",
+    "on"
+  ],
+  "setVehicleLocked": [
+    "id",
+    "locked"
+  ],
+  "setVehicleTyresCanBurst": [
+    "id",
+    "enabled"
+  ],
+  "setVoiceLink": [
+    "a",
+    "b",
+    "on"
+  ],
+  "setWorldClock": [
+    "hour",
+    "minute",
+    "second",
+    "rate"
+  ],
+  "setWorldText": [
+    "id",
+    "slot",
+    "text",
+    "x",
+    "y",
+    "z",
+    "distance",
+    "color",
+    "font",
+    "size"
+  ],
+  "setWorldWeather": [
+    "preset"
+  ],
+  "showDialog": [
+    "id",
+    "title",
+    "options",
+    "settings"
+  ],
+  "showPlayerBalances": [
+    "id",
+    "on"
+  ],
+  "spectatePlayer": [
+    "viewer",
+    "target"
+  ],
+  "stopAnimation": [
+    "id"
+  ],
+  "takePlayerMoney": [
+    "id",
+    "amount",
+    "key",
+    "stash"
+  ],
+  "taskDriveToCoord": [
+    "ped",
+    "car",
+    "x",
+    "y",
+    "z",
+    "speed",
+    "style",
+    "duration"
+  ],
+  "taskDriveWander": [
+    "ped",
+    "car",
+    "speed",
+    "style",
+    "duration"
+  ],
+  "taskEnterVehicle": [
+    "handle",
+    "vehicle",
+    "seat",
+    "duration"
+  ],
+  "taskFollowNavMeshToCoord": [
+    "ped",
+    "x",
+    "y",
+    "z",
+    "speed",
+    "duration"
+  ],
+  "taskGoToEntity": [
+    "handle",
+    "target",
+    "duration"
+  ],
+  "taskStandStill": [
+    "handle",
+    "duration"
+  ],
+  "taskWalkToCoord": [
+    "ped",
+    "x",
+    "y",
+    "z",
+    "speed",
+    "duration"
+  ],
+  "timeMs": [],
+  "transferPlayerCash": [
+    "id",
+    "target",
+    "amount",
+    "key"
+  ],
+  "transferVehicle": [
+    "entity",
+    "value",
+    "x",
+    "y",
+    "z",
+    "heading"
+  ],
+  "usePasswordAccounts": [
+    "localCharacter"
+  ],
+  "useWeatherFeed": [
+    "latitude",
+    "longitude",
+    "minutes",
+    "handler"
+  ],
+  "vehicleAt": [
+    "x",
+    "y",
+    "z",
+    "radius",
+    "ignore",
+    "world"
+  ],
+  "vehicleCustomizationPreviewApplied": [
+    "id"
+  ],
+  "vehicleHasSeatGrant": [
+    "vehicle"
+  ],
+  "watchPlayerWaypoint": [
+    "id",
+    "on",
+    "changesOnly"
+  ]
+}

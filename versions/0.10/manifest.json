@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "source_commit": "39920177001994efca6d92e9f71269e78bd0e847",
+  "note": "Commit identifies the checkout; file hashes identify exact SDK contents.",
+  "files": {
+    "runtime/lua_host.lua": "f71e1924c25af301662c71eac5a19874eaf5eba6273858ecb4cecb2b3f70b0f7",
+    "docs/LUA-API.md": "2824408ffe64a2f37616d2c738e0f306fa1a5be4074caa92f6a01a66d70c7092",
+    "docs/MOVEMENT.md": "73ceecb1945972efe1c3637117f682dad0379dfe7efd9dc43ce0aa9a5f1703a5",
+    "docs/PUSH.md": "ea8cd697c4479474cf35126b6480d15512014717043d4021f1137765a595d974",
+    "examples/starter/main.lua": "51a6637d90ff54686d8e3a9f0078a5c1521997fc55e6d681c536ab8aaf2df009",
+    "examples/lift/main.lua": "ed786fc1fabebd62859021a42a79a315956c9a20fba1a15098e851c6260791f4",
+    "examples/lift/lift.lua": "280a16a35fb27bcc8814b38633e98ab994c4242a73cd5994dad56b5ed88813b1",
+    "examples/nametags/main.lua": "99223284ebf0a2f14d1f6b68e943d0f3a7c41efa9e5eae25f3351443b610a918",
+    "title-catalog/Cargo.toml": "794be206cb6c5b70dd386367b3276849839fcae9427c6ce98ee8a671dbe34596",
+    "title-catalog/Cargo.lock": "7897ba1dbd18c787a5286b3d4b32b66268b495067d18806918117b21451f6309",
+    "title-catalog/main.rs": "5388b86c3a7ceb6f92231443dee964d8d8795f9569f654910e5b81e1375dd639",
+    "docs/TITLE-CATALOG.md": "51435b73f12b9ad92dc9bcbde90c7be0a3f2349a9f865efab5b8a67c064d6121",
+    "check/.gitignore": "6299ce0b51aa118b832412ca27dab18bfe22bef37e11c184d82167784dd8709c",
+    "check/Cargo.toml": "8ecd56fa5f5bce44953dd2ce20c534cf4ec417d0be02c89b8c7fa43c478d7ad6",
+    "check/Cargo.lock": "2261d375040f09be9d0fa862429eb755231567b5a07035e3ce74999062d27f30",
+    "check/main.rs": "59235ade7439a5020b29b17898a629fcc19361ccf9c93aa57dafeee383a7eecd",
+    "check/probe.rs": "4ad670e9ce173d6d23be095c027af29df405c4851beb162f8d6dea4908230675",
+    "README.md": "3411a3b81916591dc1554dcef521d6b7d78d16b1a9731d25ad8754660c8afa96",
+    "LICENSE": "c0e2ab29b309e525f3256edf2814c7877914d09367eb96bace6c62c3c0b8c2c3",
+    "catalogs/vehicles.csv": "98900ab8d1bd450398d123ddaec29f7c2bce80331b9835cc9c84f64f1c28d7a8",
+    "catalogs/weapons.csv": "69bd9559bc96a1a7a037692c7dfc43ab5d057c94d0a295da519cad5795ed4d6d",
+    "catalogs/map-icons.csv": "87b58f91059542c294e5efcc07999b058e57afc6be9326931d33767c16e32324",
+    "catalogs/known-names.txt": "b0d26b8dd072fbe31b12985165dfb9bee2a43875368ed53ba60892831066a3d6",
+    "api.json": "b3b712fd51b24db8a0cb62ee7a426e0a593f8b85c771ec26d5502518e378fb1a"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "source_commit": "8fdcf422e628557d2e2ad125695fd941fb17ba5e",
+  "note": "Commit identifies the checkout; file hashes identify exact SDK contents. docs/LUA-API.md drops one sentence that named another multiplayer project.",
+  "files": {
+    "runtime/lua_host.lua": "de3b755d822342756893ab056c01c1f82fadd66717fd56f0dd9d0a63ad050e8b",
+    "docs/LUA-API.md": "04ee7445b81c92476f3ca81b0eeac1b9a14fdf6642b695b349af8aaad88314b2",
+    "examples/starter/main.lua": "51a6637d90ff54686d8e3a9f0078a5c1521997fc55e6d681c536ab8aaf2df009",
+    "examples/nametags/main.lua": "99223284ebf0a2f14d1f6b68e943d0f3a7c41efa9e5eae25f3351443b610a918",
+    "title_catalog.py": "b491064d80eef037c51a0d32aae6697f468d73994bb7bc5610fc84dba5b4814c",
+    "docs/TITLE-CATALOG.md": "565b750a5a2bafd48b12f1f38d86d72feeee56a78a554f51c0700084804c72c8",
+    "check.py": "2565b1b2e0d6947fffcc65e1501d049c212c8e7221f5d98b2a983f94f0ce3c65",
+    "README.md": "4a02e65038c112539a7094e220e84c2e924ecd7e2c25f9aab6bf0a1f60070a7f",
+    "LICENSE": "c0e2ab29b309e525f3256edf2814c7877914d09367eb96bace6c62c3c0b8c2c3",
+    "catalogs/vehicles.csv": "98900ab8d1bd450398d123ddaec29f7c2bce80331b9835cc9c84f64f1c28d7a8",
+    "catalogs/weapons.csv": "69bd9559bc96a1a7a037692c7dfc43ab5d057c94d0a295da519cad5795ed4d6d",
+    "catalogs/map-icons.csv": "87b58f91059542c294e5efcc07999b058e57afc6be9326931d33767c16e32324",
+    "catalogs/known-names.txt": "b0d26b8dd072fbe31b12985165dfb9bee2a43875368ed53ba60892831066a3d6",
+    "api.json": "da0ccb9b133190db4af73ae6be19bf60e250a20f8ebd481af388062154987e52"
+  }
+}
